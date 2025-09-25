@@ -1,8 +1,7 @@
 /* Ella MacPherson
    Tic Tac Toe -- 2 Players, repeating.
    9/25/2025
-   C++ Class
-JUST CHECK WIN CONDITIONS AND THEN PUSH TO GIT*/
+   C++ Class */
 
 #include <iostream>
 #include <cstring>
